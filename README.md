@@ -1,6 +1,7 @@
-# Vector Stream Systems — Claude Code marketplace
+# MBEstudio skills: Claude Code marketplace
 
-Systems engineering skills for AI coding agents.
+Systems engineering skills for AI coding agents, by Vector Stream Systems, the
+makers of MBEstudio.
 
 ```
 /plugin marketplace add radsilent/mbestudio-skills
@@ -8,12 +9,12 @@ Systems engineering skills for AI coding agents.
 
 ## MBEstudio MCP server
 
-Connect the AI tool you already use to MBEstudio: reverse engineer existing CAD
-(STEP AP242, QIF), BOMs, KiCad netlists, ReqIF requirements and documents into one
-traceable system model, then generate, verify, simulate and export it. Remote MCP
-over Streamable HTTP; sign in with your email in the browser (OAuth 2.1, no API key).
-Describing MBEstudio and estimating a job's cost need no account; paid tools show
-the cost first and run only within the limit you set.
+Connect the AI tool you already use to MBEstudio: bring existing CAD (STEP AP242,
+QIF), BOM spreadsheets, KiCad netlists, ReqIF requirements and specification PDFs
+into one traceable SysML v2 model, then check, simulate, trade and export it. The
+server returns requirement verdicts with margins, traceability gaps and
+requirement wording findings. Remote MCP over Streamable HTTP; sign in with your email in the browser (OAuth 2.1, no API key).
+Listing the tools needs no account; running them needs a paid plan.
 
 **Server URL:** `https://studio.vectorstreamsystems.com/mcp`
 
@@ -28,7 +29,8 @@ code --add-mcp '{"name":"mbestudio","type":"http","url":"https://studio.vectorst
 
 Cursor, ChatGPT and Claude Desktop: add a remote MCP server (connector) with the URL above.
 Setup for every client: https://vectorstreamsystems.com/agents ·
-pricing: https://vectorstreamsystems.com/pricing · listed in the official MCP Registry.
+pricing: https://vectorstreamsystems.com/pricing ·
+tool list: [radsilent/mbestudio-mcp](https://github.com/radsilent/mbestudio-mcp).
 
 ### 日本語
 
@@ -44,12 +46,12 @@ pricing: https://vectorstreamsystems.com/pricing · listed in the official MCP R
 
 ## Plugins
 
-### `mbse-requirements` — free
+### `mbse-requirements`
 
 Write, review and repair system requirements to aerospace and defence
 standards. The five EARS patterns, permanent ID schemes, a banned-word list, and
 a repair workflow that shows you the diff instead of silently rewriting your
-spec.
+spec. Open source, works on plain files, and needs no MBEstudio account.
 
 ```
 /plugin install mbse-requirements@vector-stream-systems
@@ -57,16 +59,6 @@ spec.
 
 [Details](plugins/mbse-requirements/README.md) ·
 [MIT licence](LICENSE)
-
-## The full pack
-
-`mbse-requirements` is one skill of nine. The other eight cover safety analysis,
-traceability, verification, a portable model format, and operating an MBEstudio
-server. They are a one-time purchase:
-
-**https://vectorstreamsystems.com/skillpack**
-
-They are not in this repository and are licensed separately.
 
 ## Background reading
 
@@ -82,5 +74,5 @@ They are not in this repository and are licensed separately.
 
 ## Who makes this
 
-[Vector Stream Systems LLC](https://vectorstreamsystems.com) —
+[Vector Stream Systems LLC](https://vectorstreamsystems.com),
 streamline@vectorstreamsystems.com

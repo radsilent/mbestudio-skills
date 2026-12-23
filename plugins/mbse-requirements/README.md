@@ -6,7 +6,7 @@ design review.
 Your agent already writes code. Ask it for requirements and what comes back is
 compound `shall` statements, performance claims with no units or measurement
 conditions, and design decisions dressed up as requirements. It reads well
-enough to circulate, which is the problem — you find out in review, and review
+enough to circulate, which is the problem: you find out in review, and review
 is expensive.
 
 This skill covers:
@@ -19,7 +19,7 @@ This skill covers:
 - a repair workflow that shows you the diff rather than silently rewriting your
   specification.
 
-And, for reviewing a set rather than writing one — where the expensive findings
+And, for reviewing a set rather than writing one, where the expensive findings
 actually are:
 
 - a conflict sweep that catches the same quantity carrying two different values
@@ -41,34 +41,18 @@ actually are:
 /plugin install mbse-requirements@vector-stream-systems
 ```
 
-## The other eight
+## Checking requirements against a model
 
-This is one skill of nine. The rest are in the
-[MBEstudio Systems Engineering Skill Pack](https://vectorstreamsystems.com/skillpack),
-a one-time purchase:
-
-| | |
-|---|---|
-| `mbse-safety-analysis` | MIL-STD-882E severity, probability and RAC matrix, FHA guide words, FMEA, mitigation order of precedence |
-| `mbse-traceability` | Six audit queries for unverified requirements, orphans, unmitigated hazards and dead tests, plus change-impact analysis |
-| `mbse-verification` | Method selection, machine-evaluable pass criteria, evidence schema for ML and autonomy metrics |
-| `mbse-model-format` | A portable, diffable `.mbse.json` model file with a validator |
-| `mbe3d-connect` | Connecting to an MBEstudio server, and its six documented failure modes |
-| `mbe3d-load` | Getting a model in with your engineering attributes intact |
-| `mbe3d-analyze` | SPARQL over the real vocabulary, competency suites, CI gates |
-| `mbe3d-studio` | The 3D surface and the provenance model underneath it |
-
-Five of the nine work on plain files with nothing installed. The other four need
-an MBEstudio server.
+This skill works on plain files with nothing installed. To check requirements
+against a system model, connect the
+[MBEstudio MCP server](https://github.com/radsilent/mbestudio-mcp) (paid plan):
+`requirement_quality` checks the wording, `trace_gaps` finds requirements nothing
+satisfies, and `evaluate` returns each verdict with its margin.
 
 ## Licence
 
 MIT. See [LICENSE](LICENSE). Use it, change it and redistribute it, as long as
 the copyright and licence notice stay with it.
-
-The MIT licence covers this skill as published in this repository. The other
-eight skills in the pack, and the pack's own copy of this one, are sold under a
-separate licence: https://vectorstreamsystems.com/skillpack
 
 Its guidance on MIL-STD-882E, ARP4761, DO-178C and ISO 26262 is a working
 summary. It is not a substitute for the standards as issued, for a certified

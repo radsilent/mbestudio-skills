@@ -40,6 +40,8 @@ tool list: [radsilent/mbestudio-mcp](https://github.com/radsilent/mbestudio-mcp)
 シミュレーション、エクスポートを実行できるリモート MCP サーバーです。派生開発（差分開発）で、
 変更の影響範囲をモデル上で確認できます。
 
+ツールの一覧はアカウントなしで取得できます。呼び出すには、有料プランのMBEstudioアカウントが必要です。
+
 - サーバー URL: `https://studio.vectorstreamsystems.com/mcp`
 - 設定手順（日本語）: https://vectorstreamsystems.com/ja/agents
 - 料金（日本語）: https://vectorstreamsystems.com/ja/pricing
